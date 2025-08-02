@@ -1,0 +1,81 @@
+{
+  "personal": {
+    "name": "Mayank Tiwari",
+    "title": "Full Stack Developer",
+    "subtitle": "Creating digital experiences that matter",
+    "bio": "I'm a passionate full-stack developer with a strong focus on building modern, responsive web applications. I enjoy turning complex problems into simple, elegant solutions that deliver exceptional user experiences.",
+    "email": "tiwarimayank971@gmail.com",
+    "phone": "+91 8742949277",
+    "location": "New Delhi, India",
+    "resume": "https://drive.google.com/file/d/1nBqtBhkT36pVAb_NIOnA-dg_APBvJOsd/view?usp=sharing",
+    "social": {
+      "github": "https://github.com/mayank849",
+      "linkedin": "https://www.linkedin.com/in/mayank-tiwari-6a9a76255/"
+    }
+  },
+  "skills": [
+    "React",
+    "Node.js",
+    "Express",
+    "JavaScript",
+    "PostgreSQL",
+    "MongoDB",
+    "Github Actions",
+    "Tailwind CSS"
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Quizo",
+      "description": "An admin-user flashcard dashboard with JWT authentication. Users can browse and study flashcards by topic, while admins can create, update, and delete decks. Built with a clean UI and secure backend APIs.",
+      "image": "/assets/flashcard-icon.png",
+      "technologies": ["React", "MySQL", "Express", "Node.js", "JWT"],
+      "category": "web",
+      "demoUrl": "https://flashcards-6qt.pages.dev/",
+      "githubUrl": "https://github.com/mayank849/Quizo",
+      "featured": false
+    },
+    {
+      "id": 2,
+      "title": "ChatHive",
+      "description": "A real-time chat application built with the MERN stack and Socket.IO, featuring live user presence, online/offline indicators, and dynamic status updates. Secured with JWT authentication and designed with a responsive, user-friendly chat interface for seamless messaging across devices.",
+      "image": "/assets/chat-icon.png",
+      "technologies": ["Socket.io", "MongoDB", "React", "Express", "Node.js"],
+      "category": "web",
+      "demoUrl": "https://chat-app-7i3q.vercel.app/",
+      "githubUrl": "https://github.com/mayank849/chat-app",
+      "featured": false
+    },
+    {
+      "id": 3,
+      "title": "Shortly",
+      "description": "A centralized platform for managing student achievements. Students can submit their accomplishments, mentors can review and approve/reject them, and HoDs can monitor department-wide submissions. Role-based access with audit trails and analytics.",
+      "image": "/assets/OIP-removebg-preview.png",
+      "technologies": [
+    
+        "Node.js",
+        "MongoDB",
+        "Express"
+       
+      ],
+      "category": "web",
+      "demoUrl": "",
+      "githubUrl": "https://github.com/mayank849/Shortly",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "LandingVista",
+      "description": "A responsive and modern landing page built with React, Tailwind CSS, and Framer Motion. It features smooth animations, structured layout, and clean UI components — ideal for practicing frontend design and animation techniques.",
+      "image": "/assets/codenheimer-icon.png",
+      "technologies": ["React", "Tailwind CSS"],
+      "category": "web",
+      "demoUrl": "https://intern-project-flame.vercel.app/",
+      "githubUrl": "https://github.com/mayank849/intern-project",
+      "featured": false
+    }
+    
+
+  ]
+
+}
